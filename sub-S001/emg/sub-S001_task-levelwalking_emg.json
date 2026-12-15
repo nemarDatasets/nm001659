@@ -1,0 +1,14 @@
+{
+  "TaskName": "LevelWalking",
+  "TaskDescription": "Level walking, using the source task label LevelWalking",
+  "SamplingFrequency": 2000,
+  "PowerLineFrequency": "n/a",
+  "EMGChannelCount": 12,
+  "EMGReference": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Twelve right-leg muscle labels retained from the source excerpt",
+  "HardwareFilters": "n/a",
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 2.77,
+  "RecordingType": "continuous"
+}

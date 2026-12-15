@@ -1,0 +1,13 @@
+name	type	units	sampling_frequency	low_cutoff	high_cutoff	reference	status	status_description
+Vastus Lateralis	EMG	uV	2000	n/a	n/a	n/a	good	n/a
+Rectus Femoris	EMG	uV	2000	n/a	n/a	n/a	good	n/a
+Vastus Medialis	EMG	uV	2000	n/a	n/a	n/a	good	n/a
+Tibialis Anterior	EMG	uV	2000	n/a	n/a	n/a	good	n/a
+Biceps Femoris	EMG	uV	2000	n/a	n/a	n/a	good	n/a
+Semitendinosus	EMG	uV	2000	n/a	n/a	n/a	good	n/a
+Gastrocnemuis Medialis	EMG	uV	2000	n/a	n/a	n/a	good	n/a
+Gastrocnemius Lateralis	EMG	uV	2000	n/a	n/a	n/a	good	n/a
+Soleus Medialis	EMG	uV	2000	n/a	n/a	n/a	good	n/a
+Soleus Lateralis	EMG	uV	2000	n/a	n/a	n/a	good	n/a
+Peroneus Longus	EMG	uV	2000	n/a	n/a	n/a	good	n/a
+Peroneus Brevis	EMG	uV	2000	n/a	n/a	n/a	good	n/a

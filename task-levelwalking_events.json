@@ -1,0 +1,22 @@
+{
+  "onset": {
+    "Description": "Source event start relative to the excerpt start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Source event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Event meaning is not documented in the secondary package",
+    "Levels": {
+      "source_gait_event": "Source event interval; meaning not documented upstream"
+    }
+  },
+  "source_start_frame": {
+    "Description": "Event start in the source 100 Hz marker-frame coordinate"
+  },
+  "source_end_frame": {
+    "Description": "Event end in the source 100 Hz marker-frame coordinate"
+  }
+}
