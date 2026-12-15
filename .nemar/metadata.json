@@ -1,9 +1,38 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Analysis data and code for “Walking-only calibration of typical stair electromyography envelopes: incremental value of residual transfer beyond gain calibration”",
+  "description": "A BIDS-EMG dataset holding a single raw, unfiltered surface electromyography excerpt: one level-walking trial from participant S001 of the Gait120 cohort. The recording has 12 right-leg EMG channels sampled at 2,000 Hz (5,540 samples). It was converted to 24-bit BDF microvolt scale without filtering or resampling. It is a minimal raw-data companion to a secondary analysis package on walking-only calibration of stair EMG envelopes, and the processed envelopes and model outputs are omitted.",
+  "methods_description": "One LevelWalking Trial01 recording was extracted from the public Gait120 release as a numerical MAT excerpt (12 right-leg EMG channels, 2,000 Hz, values in volts). It was converted to anonymized 24-bit BDF microvolts without filtering or resampling. Two event intervals were converted from 100 Hz marker-frame coordinates and labeled source_gait_event.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Lei Liu": {}
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+    },
+    {
+      "term": "level walking"
+    },
+    {
+      "term": "stair locomotion"
+    },
+    {
+      "term": "Gait120"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.34886214.v1",
@@ -31,14 +60,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "Analysis data and code for “Walking-only calibration of typical stair electromyography envelopes: incremental value of residual transfer beyond gain calibration”",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "198 KB (2 files)"
   ],
@@ -46,34 +72,6 @@
     ".bdf",
     ".json",
     ".tsv"
-  ],
-  "description": "A BIDS-EMG dataset containing a single raw, unfiltered surface-EMG excerpt from one level-walking trial of one participant (S001) drawn from the Gait120 cohort. The recording has 12 right-leg muscle channels sampled at 2,000 Hz. It is a minimal derivative of a secondary analysis package on walking-only calibration of stair EMG envelopes. Processed phase-normalized envelopes, model outputs, and analysis artifacts are omitted.",
-  "methods_description": "One LevelWalking Trial01 recording (5,540 samples, 12 right-leg EMG channels, 2,000 Hz) was extracted from the Gait120 source MATLAB table and converted to 24-bit BDF in microvolts without filtering or resampling. Two event intervals were converted from 100 Hz marker-frame coordinates and labeled as generic source gait events.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "Walking",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
-    },
-    {
-      "term": "Gait",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
-    },
-    {
-      "term": "stair locomotion"
-    },
-    {
-      "term": "Gait120"
-    }
   ],
   "source_hash": "00932b990682a2ec3fd9f1a64c520956c95fe90e3ef4f16a48f3a2629d31b9c8"
 }
