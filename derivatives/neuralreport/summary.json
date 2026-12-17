@@ -1,0 +1,281 @@
+{
+  "qc_passed": true,
+  "generated_at": "2026-12-17T01:29:01+00:00",
+  "dataset_id": "nm001659",
+  "dataset_title": "Analysis data and code for \u201cWalking-only calibration of typical stair electromyography envelopes: incremental value of residual transfer beyond gain calibration\u201d",
+  "modality": "emg",
+  "wrapper_class": "BidsEmg",
+  "tier": "light",
+  "neuralreport_mode": "route_study+validate_study",
+  "route_note": "",
+  "n_subjects": 1,
+  "n_recordings": 1,
+  "n_recordings_discovered": 1,
+  "recording_hours": 0.000769,
+  "sampling_frequencies_hz": [
+    2000.0
+  ],
+  "channel_counts": {
+    "min": 12,
+    "max": 12,
+    "median": 12.0,
+    "unique": [
+      12
+    ]
+  },
+  "bad_channel_fraction": 0.0,
+  "corrupt_recordings": 0,
+  "all_nan_recordings": 0,
+  "all_flatline_recordings": 0,
+  "neuralreport_verdict": {
+    "study": "BidsEmg",
+    "task": null,
+    "tier": "light",
+    "event_type": "",
+    "epoch_window": [
+      -0.1,
+      1.0
+    ],
+    "modality": "emg",
+    "dataset": {
+      "n_events": 3,
+      "event_types": [
+        "Emg",
+        "Stimulus"
+      ]
+    },
+    "qc": {
+      "n_subjects_excluded": null
+    },
+    "analyses": {},
+    "verdict": "no_signal_check",
+    "verdict_reasons": [],
+    "criteria": {
+      "minimum_subjects": 2,
+      "flag_priority": [
+        "fail",
+        "alignment_suspect",
+        "leakage_suspect",
+        "latency_suspect",
+        "no_signal_check"
+      ],
+      "correlation": {
+        "min_effect": 0.01,
+        "leakage_high": 0.2,
+        "alpha": 0.05,
+        "consistency_min": 0.6
+      },
+      "classification": {
+        "min_effect": 0.02,
+        "leakage_high": 0.98,
+        "alpha": 0.05,
+        "consistency_min": 0.6
+      },
+      "encoding": {
+        "degenerate_corr": 0.98,
+        "degenerate_leakage_frac": 0.5
+      },
+      "correlation_leakage_by_modality": {
+        "emg": 0.4,
+        "fast_ep": 0.4,
+        "spikes": 0.4
+      },
+      "peak_latency_bands": {
+        "emg": [
+          0.0,
+          0.2
+        ],
+        "fast_ep": [
+          0.1,
+          0.4
+        ],
+        "fmri": [
+          3.0,
+          8.0
+        ],
+        "fnirs": [
+          5.0,
+          8.0
+        ],
+        "spikes": [
+          0.05,
+          0.24
+        ]
+      },
+      "metric_families": {
+        "correlation": [
+          "corr",
+          "pearsonr",
+          "spearmanr"
+        ],
+        "balanced_accuracy": [
+          "bac",
+          "balancedaccuracy"
+        ]
+      },
+      "neuro_modalities": [
+        {
+          "match": "fmri",
+          "modality": "fmri"
+        },
+        {
+          "match": "fnirs",
+          "modality": "fnirs"
+        },
+        {
+          "match": "nirs",
+          "modality": "fnirs"
+        },
+        {
+          "match": "spikes",
+          "modality": "spikes"
+        },
+        {
+          "match": "emg",
+          "modality": "emg"
+        },
+        {
+          "match": "eeg",
+          "modality": "fast_ep"
+        },
+        {
+          "match": "meg",
+          "modality": "fast_ep"
+        },
+        {
+          "match": "ieeg",
+          "modality": "fast_ep"
+        }
+      ],
+      "verdict_flags": {
+        "alignment_suspect": [
+          "flat",
+          "not_significant",
+          "inconsistent"
+        ],
+        "fail": [
+          "negative"
+        ],
+        "latency_suspect": [
+          "latency_out_of_band"
+        ],
+        "leakage_suspect": [
+          "leakage_suspect"
+        ],
+        "no_signal_check": [
+          "chance_unknown",
+          "insufficient_support"
+        ]
+      },
+      "severity": {
+        "alignment_suspect": 4,
+        "fail": 5,
+        "latency_suspect": 2,
+        "leakage_suspect": 3,
+        "no_signal_check": 0,
+        "ok": 1
+      }
+    },
+    "thresholds": {
+      "flat_eps": 0.01,
+      "leakage_threshold": 0.2,
+      "peak_latency_bands": {
+        "emg": [
+          0.0,
+          0.2
+        ],
+        "fast_ep": [
+          0.1,
+          0.4
+        ],
+        "fmri": [
+          3.0,
+          8.0
+        ],
+        "fnirs": [
+          5.0,
+          8.0
+        ],
+        "spikes": [
+          0.05,
+          0.24
+        ]
+      }
+    },
+    "index": {
+      "study": "BidsEmg",
+      "task": "Other",
+      "device": "EMG",
+      "report": "bidsemg/bidsemg_light_20261217T012856Z_validation.html",
+      "snapshot_key": "bidsemg_light",
+      "figures": {},
+      "primary": null,
+      "primary_kind": null,
+      "spatial": null,
+      "tier": "light",
+      "tier_description": "3 participants, SLURM, fast iteration",
+      "tier_query": "subject_index < 3",
+      "projection": null,
+      "task_name": null
+    },
+    "cache_deps": {
+      "top_level": [
+        "schema_version=3,section=connectivity,type=_RenderSectionStep,study={name=BidsEmg,query=subject_index--3},neuro_extractor={clamp...260-bdf08102"
+      ],
+      "branches": [],
+      "owned": {},
+      "cache_root": "b9e5be2a7fc930d2",
+      "complete": true
+    },
+    "generated_at": "2026-12-17T01:28:56+00:00",
+    "invocation_id": "6cf3925756cf41559ae489e1a83f483c",
+    "effective_query": "subject_index < 3",
+    "projection": null,
+    "timings": {
+      "schema": 0,
+      "extractors": {},
+      "sections": {
+        "verdict": 0.0001859217882156372,
+        "overview": 0.0004940927028656006,
+        "data_volume": 0.001618221402168274,
+        "study_overview": 0.25025123357772827,
+        "sensor3d": 0.0001281648874282837,
+        "events": 0.001899436116218567,
+        "evoked": 2.995133399963379e-06,
+        "decoding": 1.1771917343139648e-06,
+        "drop_grid": 1.1175870895385742e-06,
+        "encoding": 9.5367431640625e-07,
+        "connectivity": 1.5944242477416992e-06,
+        "config": 0.005535796284675598,
+        "runtime": 0.00010636448860168457
+      },
+      "slurm_jobs": {},
+      "slurm_queue": {},
+      "subject_compute": {},
+      "extractor_prepare": {},
+      "cluster": "auto",
+      "mode": "cached",
+      "recorded_at": "2026-12-17T01:28:56+00:00",
+      "context": {
+        "study": "BidsEmg",
+        "task": null,
+        "tier": "light",
+        "cluster": "auto",
+        "analysis": "a961915e0f529822e46cd5d44041c6d7ee9cc5c9e56c6179691ce805119ec8c1"
+      },
+      "total_s": 0.4414198696613312,
+      "accounted_s": 0.33607545495033264,
+      "overhead_s": 0.10534441471099854,
+      "phases": {
+        "events loading (Study.run)": 0.01981694996356964,
+        "events url map": 0.001799747347831726,
+        "figures build": 0.00129033625125885,
+        "verdict": 0.0001598447561264038,
+        "report + figures": 0.313008576631546
+      },
+      "steps": {}
+    },
+    "single_file_report": "bidsemg/bidsemg_light_20261217T012856Z_validation.single.html"
+  },
+  "failures": []
+}
