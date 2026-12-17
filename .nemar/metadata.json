@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Analysis data and code for “Walking-only calibration of typical stair electromyography envelopes: incremental value of residual transfer beyond gain calibration”",
-  "description": "A BIDS-EMG dataset holding a single raw, unfiltered surface electromyography excerpt: one level-walking trial from participant S001 of the Gait120 cohort. The recording has 12 right-leg EMG channels sampled at 2,000 Hz (5,540 samples). It was converted to 24-bit BDF microvolt scale without filtering or resampling. It is a minimal raw-data companion to a secondary analysis package on walking-only calibration of stair EMG envelopes, and the processed envelopes and model outputs are omitted.",
-  "methods_description": "One LevelWalking Trial01 recording was extracted from the public Gait120 release as a numerical MAT excerpt (12 right-leg EMG channels, 2,000 Hz, values in volts). It was converted to anonymized 24-bit BDF microvolts without filtering or resampling. Two event intervals were converted from 100 Hz marker-frame coordinates and labeled source_gait_event.",
+  "description": "A BIDS-EMG dataset containing a single raw, unfiltered surface-EMG excerpt (one level-walking trial from participant S001, 12 right-leg channels, 2,000 Hz, 5,540 samples) taken from the secondary analysis package for a study of walking-only calibration of stair EMG envelopes. The excerpt derives from the Gait120 locomotion and electromyography dataset and was converted to 24-bit BDF in microvolts without filtering or resampling. Processed phase-normalized envelopes, model outputs and other analysis artifacts from the full package are omitted.",
+  "methods_description": "Surface EMG was recorded from 12 right-leg muscles at 2,000 Hz during a level-walking trial (LevelWalking Trial01) in the underlying Gait120 dataset. The numerical values in volts were extracted from the source MATLAB table and converted to BDF microvolt scale without filtering or resampling. Two event intervals were converted from 100 Hz marker-frame coordinates and labeled source_gait_event.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,18 +16,18 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "EMG"
-    },
-    {
-      "term": "Gait",
+      "term": "Walking",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     },
     {
-      "term": "level walking"
+      "term": "surface EMG"
     },
     {
       "term": "stair locomotion"
+    },
+    {
+      "term": "calibration"
     },
     {
       "term": "Gait120"
@@ -70,8 +70,10 @@
   ],
   "formats": [
     ".bdf",
+    ".html",
     ".json",
+    ".md",
     ".tsv"
   ],
-  "source_hash": "00932b990682a2ec3fd9f1a64c520956c95fe90e3ef4f16a48f3a2629d31b9c8"
+  "source_hash": "3161644c1e8c0269ddf3fed2dbd4bc7afaa60bcac87db0debcc254c2a2309383"
 }
