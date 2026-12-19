@@ -1,8 +1,8 @@
 {
-  "Name": "Analysis data and code for \u201cWalking-only calibration of typical stair electromyography envelopes: incremental value of residual transfer beyond gain calibration\u201d",
+  "Name": "Analysis data and code for \u201cWalking-only calibration of typical stair electromyography envelopes: incremental value of residual transfer beyond gain calibration\u201d (raw EMG trial only; analysis code not included)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "License": "CC-BY-4.0",
   "Authors": [
     "Lei Liu"

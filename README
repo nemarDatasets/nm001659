@@ -1,4 +1,4 @@
-# Analysis data and code for “Walking-only calibration of typical stair electromyography envelopes: incremental value of residual transfer beyond gain calibration”
+# Analysis data and code for “Walking-only calibration of typical stair electromyography envelopes: incremental value of residual transfer beyond gain calibration” (raw EMG trial only; analysis code not included)
 
 This BIDS-EMG dataset contains the one raw, unfiltered numerical surface-EMG excerpt included in the secondary analysis package, not the package's processed phase-normalized envelopes or frozen model outputs.
 

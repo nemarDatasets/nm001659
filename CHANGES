@@ -1,3 +1,6 @@
+1.0.2 2026-12-19
+  - Added explicit scope qualifier '(raw EMG trial only; analysis code not included)' to Name and README heading.
+
 1.0.1 2026-12-17
   - Generated derivatives/neuralreport/ via neural_report_qc.
 
