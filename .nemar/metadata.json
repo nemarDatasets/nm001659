@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Analysis data and code for “Walking-only calibration of typical stair electromyography envelopes: incremental value of residual transfer beyond gain calibration” (raw EMG trial only; analysis code not included)",
-  "description": "A BIDS-EMG dataset containing a single raw, unfiltered surface electromyography excerpt from a level-walking trial (participant S001) drawn from the Gait120 locomotion dataset. It includes 5,540 samples from 12 right-leg muscle channels recorded at 2,000 Hz, converted to 24-bit BDF in microvolts without filtering or resampling. It accompanies a secondary analysis of walking-only calibration of stair EMG envelopes; processed envelopes, models and analysis code are omitted.",
-  "methods_description": "Surface EMG was recorded from 12 right-leg muscles at 2,000 Hz during level walking (Trial01). The numerical volts matrix from the source MATLAB table was converted to anonymized 24-bit BDF microvolts without filtering or resampling. Two gait event intervals were converted from 100 Hz marker-frame coordinates.",
+  "description": "A BIDS-EMG dataset containing a single raw, unfiltered surface EMG excerpt of level walking (12 right-leg muscle channels, 2,000 Hz, 5,540 samples) from one anonymized participant. It is derived from the secondary analysis package for a study on walking-only calibration of stair EMG envelopes, and the recording itself comes from the Gait120 locomotion dataset. Processed phase-normalized envelopes, models, and analysis code from the original package are not included.",
+  "methods_description": "One LevelWalking Trial01 recording from pseudonymous participant S001 was extracted from the public Gait120 release. It has 12 right-leg surface EMG channels sampled at 2,000 Hz. Values were converted from volts to a 24-bit BDF microvolt scale without filtering or resampling. Two event intervals were converted from 100 Hz marker-frame coordinates.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,18 +19,18 @@
       "term": "EMG"
     },
     {
-      "term": "Gait",
+      "term": "Walking",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     },
     {
-      "term": "level walking"
+      "term": "gait"
     },
     {
       "term": "stair locomotion"
     },
     {
-      "term": "BIDS-EMG"
+      "term": "calibration"
     }
   ],
   "related_identifiers": [
@@ -76,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f4917c74323c4d9f90ac3c53917e86dc4942e70fa0565ffc51b1185970002595"
+  "source_hash": "d97fe4e98a14cd76806dd0ac32f394af9ecd415524417327300d9e9cdbbb256a"
 }
