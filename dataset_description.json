@@ -1,5 +1,5 @@
 {
-  "Name": "Analysis data and code for \u201cWalking-only calibration of typical stair electromyography envelopes: incremental value of residual transfer beyond gain calibration\u201d (raw EMG trial only; analysis code not included)",
+  "Name": "Analysis data and code for “Walking-only calibration of typical stair electromyography envelopes: incremental value of residual transfer beyond gain calibration” (raw EMG trial only; analysis code not included)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "Version": "1.0.2",
@@ -37,5 +37,6 @@
     "source": "https://figshare.com/articles/dataset/Analysis_data_and_code_for_Walking-only_calibration_of_typical_stair_electromyography_envelopes_incremental_value_of_residual_transfer_beyond_gain_calibration_/34886214/1",
     "underlying_gait120": "https://doi.org/10.6084/m9.figshare.27677016.v1",
     "gait120_paper": "https://doi.org/10.1038/s41597-025-05391-0"
-  }
+  },
+  "DatasetDOI": "10.82901/nemar.nm001659"
 }
